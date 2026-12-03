@@ -1,0 +1,16 @@
+USB Device Control & Monitoring Framework
+
+A Python toolkit that detects, monitors, and restricts unauthorized USB
+activity on a Linux system. Built as part of a cybersecurity internship
+project (Blue Team / endpoint protection track).
+
+What it does
+
+Detects USB storage devices as they're plugged in or removed
+Fingerprints each device by Vendor ID, Product ID, and Serial number
+Checks every device against an allowlist/blocklist policy
+Flags devices with missing/suspicious identifiers as possibly spoofed
+Audits file creation, modification, and deletion on approved USB drives
+Flags unusually large file transfers
+Logs every event (human-readable + structured JSON)
+Generates a final audit report summarizing all activity
